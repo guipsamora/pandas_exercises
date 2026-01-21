@@ -2,5 +2,5 @@
 .Rproj
 .Rproj.user
 .python
-.zip
-.tsv
+*.zip
+*.tsv
