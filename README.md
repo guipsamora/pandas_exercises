@@ -20,7 +20,8 @@ Suggestions and collaborations are more than welcome.🙂 Please open an issue o
 |[Getting and knowing](#getting-and-knowing)      | [Merge](#merge)                                |[Time Series](#time-series)|
 |[Filtering and Sorting](#filtering-and-sorting)  | [Stats](#stats)                                |[Deleting](#deleting)       |
 |[Grouping](#grouping)							  | [Visualization](#visualization)                |Indexing           |
-|[Apply](#apply)							      | [Creating Series and DataFrames](#creating-series-and-dataframes) 		            |Exporting|
+|[Apply](#apply) | [Creating Series and DataFrames](#creating-series-and-dataframes) |  |
+
 
 ### [Getting and knowing](https://github.com/guipsamora/pandas_exercises/tree/master/01_Getting_%26_Knowing_Your_Data)  
 - [ ] [Chipotle](https://github.com/guipsamora/pandas_exercises/tree/master/01_Getting_%26_Knowing_Your_Data/Chipotle)
